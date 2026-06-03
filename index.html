@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANT LABRA · Diseno Integral</title>
+  <meta name="description" content="Antonia Labra Barraza — Diseno Integral, PUC Chile. Santiago 2026.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CURSOR — no tocar -->
+  <div id="cur"></div>
+  <div id="cur-ring"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       LOADER — Cambia el nombre y subtitulo
+  ═══════════════════════════════════════════════════════ -->
+  <div id="loader">
+    <div class="l-word"><span id="lw">ANT LABRA</span></div>
+    <div class="l-line" id="ll"></div>
+    <div class="l-sub"  id="ls">Santiago · Diseno Integral · 2026</div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAV — Cambia logo y links
+  ═══════════════════════════════════════════════════════ -->
+  <nav id="nav">
+    <a class="n-logo" href="#">ANT LABRA</a>
+    <div class="n-links">
+      <a href="#stack-section">Trabajo</a>
+      <a href="#about">Sobre mi</a>
+      <a href="#contact">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO — Cambia h-label, h-line x2, h-desc
+  ═══════════════════════════════════════════════════════ -->
+  <section id="hero">
+    <p class="h-tag">Diseno Integral · PUC Chile · 2026</p>
+    <p class="h-label">Portafolio</p>
+    <h1 class="h-name">
+      <span class="h-line"><span>Antonia</span></span>
+      <span class="h-line"><span>Labra Barraza</span></span>
+    </h1>
+    <div class="h-foot">
+      <p class="h-desc">
+        Diseno desde la emocion, el territorio y la memoria.
+        Lo grafico, lo audiovisual y la fotografia como lenguaje politico y sensible.
+      </p>
+      <div class="h-scroll">
+        <div class="h-scroll-line"></div>
+        Scroll
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       STACK DE VINILOS
+       NO editar este bloque HTML.
+       Toda la logica y datos estan en main.js → array ITEMS.
+       Al hacer scroll las portadas se van revelando una a una.
+       Flechas ← → o click en los puntitos para saltar.
+       Click en la portada del frente abre el overlay.
+  ═══════════════════════════════════════════════════════ -->
+  <section id="stack-section">
+
+    <div class="stack-header rv">
+      <span class="s-label">Trabajo seleccionado</span>
+      <span class="s-hint">Scroll para explorar</span>
+    </div>
+
+    <!-- Contenedor sticky -->
+    <div class="stack-sticky">
+      <!-- Escena donde viven las cards -->
+      <div class="stack-scene"></div>
+      <!-- UI superpuesta -->
+      <div class="stack-dots"></div>
+      <div class="stack-idx">01 / 10</div>
+      <div class="stack-nav">
+        <button class="stack-btn" id="btn-prev">Anterior</button>
+        <button class="stack-btn" id="btn-next">Siguiente</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       OVERLAY GLASS — no tocar, se llena desde main.js
+  ═══════════════════════════════════════════════════════ -->
+  <div id="overlay">
+    <div class="ov-bg" id="ov-bg-click"></div>
+    <div class="ov-panel">
+
+      <div class="ov-top">
+        <span class="ov-num" id="ov-num"></span>
+        <button class="ov-x" id="ov-cl"><div class="ov-x-icon"></div>Cerrar</button>
+      </div>
+
+      <!-- Imagen hero del overlay -->
+      <div class="ov-hero">
+        <img class="ov-hero-img" id="ov-hero-img" src="" alt="">
+        <div class="ov-hero-cap" id="ov-hero-cap"></div>
+      </div>
+
+      <div class="ov-content">
+        <p  class="ov-eyebrow"  id="ov-ey"></p>
+        <h2 class="ov-h"        id="ov-h"></h2>
+        <div class="ov-media"   id="ov-m"></div>
+        <div class="ov-cols" id="ov-cols">
+          <div class="ov-body-txt" id="ov-txt"></div>
+          <div class="ov-meta"     id="ov-dt"></div>
+        </div>
+        <div class="ov-foot">
+          <button id="ov-pv">Anterior</button>
+          <button id="ov-nx">Siguiente</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       SOBRE MI
+       Edita libremente los textos.
+       La glass card tiene 3 columnas:
+         col 1 → Formacion y Experiencia
+         col 2 → Herramientas (ajusta width en .ab-skill-fill)
+         col 3 → Areas + Idiomas
+  ═══════════════════════════════════════════════════════ -->
+  <section id="about">
+
+    <div class="about-intro">
+      <div class="rv-l">
+        <div class="ab-big">
+          Diseno desde<br>la emocion,<br>el territorio<br>y la memoria.
+        </div>
+        <p class="ab-tagline">
+          Estudiante de Diseno Integral buscando practica profesional en un equipo que crea con proposito.
+        </p>
+      </div>
+      <div class="ab-bio rv">
+        <p>Soy Antonia Labra Barraza, estudiante de tercer ano de Diseno Integral en la Pontificia Universidad Catolica de Chile. Mi practica se mueve entre lo grafico, lo audiovisual y la fotografia, disciplinas que entiendo como lenguajes capaces de transformar la manera en que percibimos y habitamos el mundo.</p>
+        <p>Desde siempre he estado ligada a espacios culturales: la musica, la danza y el teatro son parte de mi historia. Ese recorrido me dio una sensibilidad particular hacia el proceso creativo y la expresion humana en todas sus formas.</p>
+        <p>Mi enfoque de diseno pone en el centro a las personas y sus contextos. Me interesa el rescate cultural, el compromiso social y la narrativa como herramienta politica. Creo que el diseno tiene el poder y la responsabilidad de imaginar futuros mas justos, sensibles y humanos.</p>
+        <p>Actualmente me desempeno como ayudante en el curso Introduccion al Proyecto de Diseno en la Escuela de Diseno UC, acompanando a estudiantes de primer ano en sus primeros acercamientos al pensamiento proyectual.</p>
+      </div>
+    </div>
+
+    <!-- Glass CV card -->
+    <div class="about-card rv">
+
+      <div class="ab-col">
+        <div class="ab-col-title">Formacion y Experiencia</div>
+        <div class="ab-item">
+          <div class="ab-item-title">Diseno Integral</div>
+          <div class="ab-item-sub">Pontificia Universidad Catolica de Chile</div>
+          <div class="ab-item-date">2023 — presente · Tercer ano</div>
+        </div>
+        <div class="ab-item">
+          <div class="ab-item-title">Ayudante de Catedra</div>
+          <div class="ab-item-sub">Introduccion al Proyecto de Diseno · Escuela de Diseno UC</div>
+          <div class="ab-item-date">2025 — presente</div>
+        </div>
+        <div class="ab-item">
+          <div class="ab-item-title">Taller Escenarios Futuros</div>
+          <div class="ab-item-sub">A imagen y semejanza · Diseno especulativo</div>
+          <div class="ab-item-date">2026</div>
+        </div>
+        <div class="ab-item">
+          <div class="ab-item-title">Proyecto UC × Notre Dame</div>
+          <div class="ab-item-sub">Diseno estrategico · Parroquia La Bandera</div>
+          <div class="ab-item-date">2024</div>
+        </div>
+      </div>
+
+      <div class="ab-col">
+        <div class="ab-col-title">Herramientas</div>
+        <div class="ab-skills">
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Adobe Premiere Pro</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:90%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Adobe Lightroom</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:85%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Adobe Illustrator</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Adobe InDesign</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:75%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Figma</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:70%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Fotografia analogica / digital</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:88%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Direccion audiovisual</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:82%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ab-col">
+        <div class="ab-col-title">Areas de enfoque</div>
+        <div class="ab-item">
+          <div class="ab-item-title">Diseno Especulativo</div>
+          <div class="ab-item-sub">Escenarios futuros, investigacion critica y propuesta de sistemas alternativos.</div>
+        </div>
+        <div class="ab-item">
+          <div class="ab-item-title">Narrativa Audiovisual</div>
+          <div class="ab-item-sub">Direccion, fotografia y montaje. Video experimental y ensayo documental.</div>
+        </div>
+        <div class="ab-item">
+          <div class="ab-item-title">Rescate Cultural</div>
+          <div class="ab-item-sub">Diseno como herramienta de memoria, identidad y compromiso social.</div>
+        </div>
+        <div class="ab-col-title" style="margin-top:2.5rem">Idiomas</div>
+        <div class="ab-skills">
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Espanol</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:100%"></div></div>
+          </div>
+          <div class="ab-skill-row">
+            <span class="ab-skill-name">Ingles</span>
+            <div class="ab-skill-bar"><div class="ab-skill-fill" style="width:72%"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="about-close rv">
+      <p class="about-close-txt">
+        Busco ese cruce unico entre lo que me apasiona y lo que el mundo necesita.
+      </p>
+      <p class="about-close-sub">Disponible para practica profesional · 2026</p>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACTO — Cambia email y links
+  ═══════════════════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="ct-big rv-slow">Hablemos.</div>
+    <div class="ct-row rv">
+      <a class="ct-mail" href="mailto:antonialabrabarraza@uc.cl">antonialabrabarraza@uc.cl</a>
+      <div class="ct-soc">
+        <a href="https://www.instagram.com/opticaquieta/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/antonia-labra-barraza-6b6877342/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>2026 Antonia Labra Barraza</span>
+    <span>Diseno Integral · PUC Chile</span>
+    <span>antlb.cl</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
